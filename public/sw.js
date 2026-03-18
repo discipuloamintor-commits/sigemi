@@ -11,7 +11,6 @@ const CACHE_NAME = 'boch-lend-v4';
 const urlsToCache = [
   '/',
   '/manifest.json',
-  '/lovable-uploads/15f313b6-814c-4267-a0b9-9f8375b0be63.png',
 ];
 
 // Install event - cache resources
